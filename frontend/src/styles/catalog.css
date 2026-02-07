@@ -1,0 +1,74 @@
+/* --- Premium look --- */
+.hero-grad {
+  background: radial-gradient(1200px 500px at 20% 10%, rgba(13,110,253,.28), transparent 60%),
+              radial-gradient(900px 450px at 80% 0%, rgba(111,66,193,.22), transparent 60%),
+              linear-gradient(180deg, rgba(33,37,41,1) 0%, rgba(0,0,0,1) 100%);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.card-product {
+  background: rgba(33,37,41,.75);
+  border: 1px solid rgba(255,255,255,.08);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  overflow: hidden;
+}
+.card-product:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(0,0,0,.45);
+  border-color: rgba(255,255,255,.18);
+}
+
+.thumb {
+  height: 180px;
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.05);
+  transform: scale(1.02);
+}
+
+.pill-price {
+  background: rgba(13,110,253,.15);
+  border: 1px solid rgba(13,110,253,.35);
+  color: #cfe2ff;
+}
+
+.badge-soft {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  color: rgba(255,255,255,.85);
+}
+
+.search-glow:focus-within {
+  box-shadow: 0 0 0 .25rem rgba(13,110,253,.15);
+  border-color: rgba(13,110,253,.4) !important;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* --- Product page --- */
+.product-hero {
+  background: radial-gradient(1000px 400px at 10% 0%, rgba(13,110,253,.18), transparent 55%),
+              linear-gradient(180deg, rgba(33,37,41,1) 0%, rgba(0,0,0,1) 100%);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.price-xl {
+  background: rgba(13,110,253,.18);
+  border: 1px solid rgba(13,110,253,.45);
+  color: #cfe2ff;
+}
+
+.kv {
+  border-bottom: 1px dashed rgba(255,255,255,.12);
+  padding: .5rem 0;
+}
+.kv:last-child { border-bottom: 0; }
+
+.sticky-box {
+  position: sticky;
+  top: 1rem;
+}
